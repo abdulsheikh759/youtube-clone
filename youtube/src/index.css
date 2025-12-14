@@ -1,8 +1,31 @@
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap');
 @import "tailwindcss";
 
 :root {
-  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+  font-family: "Open Sans", sans-serif;
+  font-optical-sizing: auto;
   line-height: 1.5;
-  font-weight: 400;
+    /* background-color: #0F0F0F; */
 }
- 
+
+/* Hide scrollbar by default */
+.scrollbar-hide::-webkit-scrollbar {
+  width: 0px;
+  height: 0px;
+}
+
+/* Show scrollbar when hovering */
+.scrollbar-show:hover::-webkit-scrollbar {
+  width: 6px;
+}
+
+.scrollbar-show:hover::-webkit-scrollbar-track {
+  background: #e5e7eb;
+  /* gray-200 */
+}
+
+.scrollbar-show:hover::-webkit-scrollbar-thumb {
+  background: #9ca3af;
+  /* gray-400 */
+  border-radius: 20px;
+}
